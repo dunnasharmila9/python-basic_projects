@@ -1,3 +1,23 @@
+# Question 6: Password Strength Validator
+# Write a function validate_password(pwd).
+#
+# Conditions:
+# - Password length must be at least 8 characters.
+# - Must contain at least one digit.
+# - Must contain at least one special character (!, @, #).
+#
+# Return:
+# - "Strong"
+# - "Moderate"
+# - "Weak"
+#
+# Example 1:
+# Input: validate_password("Password123!")
+# Output: Strong
+#
+# Example 2:
+# Input: validate_password("pass1")
+# Output: Weak
 def validpassword(password):
     has_digit=False
     has_special=False

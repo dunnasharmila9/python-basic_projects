@@ -1,3 +1,15 @@
+# Question 4: Leap Year Checker
+# Write a function is_leap_year(year)
+# that returns True if the given year is a leap year;
+# otherwise, return False.
+#
+# Example 1:
+# Input: is_leap_year(2024)
+# Output: True
+#
+# Example 2:
+# Input: is_leap_year(2023)
+# Output: False
 def leapyear(year):
     if year%400==0:
         return True
